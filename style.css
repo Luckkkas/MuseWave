@@ -1,13 +1,13 @@
 :root {
-    --bg: #101211;
-    --sidebar: #151916;
-    --surface: #1b211d;
-    --surface-hover: #242d26;
-    --border: #29322c;
-    --text: #f2f5f2;
-    --muted: #89938c;
-    --accent: #a0e6b2;
-    --accent-dark: #68c889;
+    --bg: #0d1411;
+    --sidebar: #111a16;
+    --surface: #18231e;
+    --surface-hover: #22322b;
+    --border: #26372f;
+    --text: #f2f8f5;
+    --muted: #86998f;
+    --accent: #3ddc97;
+    --accent-dark: #22a56b;
     --white: #ffffff;
 }
 
@@ -75,7 +75,7 @@ a {
 }
 
 .side-heading {
-    color: #69736c;
+    color: #6b8076;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -109,7 +109,7 @@ a {
 
 .nav-link.active {
     color: var(--accent);
-    background: rgba(160, 230, 178, 0.09);
+    background: rgba(61, 220, 151, 0.09);
 }
 
 .library-heading {
@@ -121,7 +121,7 @@ a {
 }
 
 .mini-note {
-    background: linear-gradient(135deg, #243328, #171e19);
+    background: linear-gradient(135deg, #1a2e25, #0f1814);
     border: 1px solid var(--border);
     padding: 19px;
     border-radius: 12px;
@@ -182,14 +182,14 @@ a {
 }
 
 .search-box input::placeholder {
-    color: #737e76;
+    color: #75897f;
 }
 
 .profile {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #c0c9c2;
+    color: #c0d0c7;
     font-size: 12px;
     white-space: nowrap;
 }
@@ -200,7 +200,7 @@ a {
     border-radius: 50%;
     display: grid;
     place-items: center;
-    background: #263b2d;
+    background: #1c3a2c;
     color: var(--accent);
     font-weight: 700;
 }
@@ -214,9 +214,9 @@ a {
     border-radius: 17px;
     overflow: hidden;
     background:
-        radial-gradient(circle at 85% 45%, #345b40 0%, transparent 38%),
-        linear-gradient(115deg, #222e25, #141b17 70%);
-    border: 1px solid #304435;
+        radial-gradient(circle at 85% 45%, #1f6b4a 0%, transparent 38%),
+        linear-gradient(115deg, #1a2e25, #0f1814 70%);
+    border: 1px solid #2a4a3b;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -248,7 +248,7 @@ a {
 }
 
 .hero p {
-    color: #a0aaa2;
+    color: #a0b5aa;
     line-height: 1.7;
     font-size: 13px;
     margin-bottom: 23px;
@@ -256,7 +256,7 @@ a {
 
 .primary-btn {
     background: var(--accent);
-    color: #142018;
+    color: #07140e;
     border: none;
     border-radius: 7px;
     padding: 13px 20px;
@@ -266,9 +266,9 @@ a {
 }
 
 .primary-btn:hover {
-    background: #c0f5ce;
+    background: #8ff0c0;
     transform: translateY(-2px);
-    box-shadow: 0 7px 25px rgba(155, 231, 177, 0.15);
+    box-shadow: 0 7px 25px rgba(61, 220, 151, 0.15);
 }
 
 .hero-art {
@@ -290,24 +290,24 @@ a {
 .orb-one {
     width: 200px;
     height: 200px;
-    background: radial-gradient(circle at 35% 30%, #a4e9b2, #315d40 55%, #17271c);
+    background: radial-gradient(circle at 35% 30%, #8ff0c0, #1f7a52 55%, #0f2a1d);
     opacity: 0.7;
-    box-shadow: 0 0 80px rgba(104, 206, 132, 0.18);
+    box-shadow: 0 0 80px rgba(40, 190, 120, 0.18);
 }
 
 .orb-two {
     width: 250px;
     height: 250px;
-    border: 1px solid rgba(155, 231, 177, 0.15);
+    border: 1px solid rgba(61, 220, 151, 0.15);
     transform: rotate(35deg) scaleX(0.55);
 }
 
 .hero-note {
     position: relative;
     z-index: 2;
-    color: #d8ffe1;
+    color: #d9fbe9;
     font-size: 90px;
-    text-shadow: 0 0 40px rgba(155, 231, 177, 0.5);
+    text-shadow: 0 0 40px rgba(61, 220, 151, 0.5);
 }
 
 .hero-equalizer {
@@ -442,7 +442,7 @@ a {
 }
 
 .track-number {
-    color: #707b73;
+    color: #728579;
     font-size: 11px;
 }
 
@@ -462,7 +462,7 @@ a {
 }
 
 .thumb-blue {
-    background: linear-gradient(135deg, #447baf, #192e48);
+    background: linear-gradient(135deg, #2f8f8a, #123533);
 }
 
 .thumb-red {
@@ -517,7 +517,7 @@ a {
 .heart-btn {
     background: none;
     border: none;
-    color: #879189;
+    color: #879a8f;
     font-size: 20px;
     transition: 0.2s;
 }
@@ -558,9 +558,9 @@ a {
     aspect-ratio: 1;
     border-radius: 13px;
     background:
-        radial-gradient(circle at 50% 45%, #8fd9a4, transparent 25%),
-        radial-gradient(circle at 30% 70%, #315e3e, transparent 50%),
-        linear-gradient(145deg, #263e2d, #111813);
+        radial-gradient(circle at 50% 45%, #6fe0a8, transparent 25%),
+        radial-gradient(circle at 30% 70%, #1f7a52, transparent 50%),
+        linear-gradient(145deg, #1c3a2c, #0c1612);
     display: grid;
     place-items: center;
     margin-bottom: 23px;
@@ -569,8 +569,8 @@ a {
 
 .now-art-inner {
     font-size: 75px;
-    color: #c7f4d1;
-    text-shadow: 0 0 35px rgba(155, 231, 177, 0.5);
+    color: #cdf7e1;
+    text-shadow: 0 0 35px rgba(61, 220, 151, 0.5);
 }
 
 .right-panel h3 {
@@ -652,7 +652,7 @@ a {
 
 .panel-playlists p {
     padding: 11px 0;
-    color: #c5cdc7;
+    color: #c5d6cc;
     font-size: 11px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.045);
 }
@@ -678,7 +678,7 @@ a {
     grid-template-columns: 1fr 1.3fr 1fr;
     align-items: center;
     gap: 25px;
-    background: rgba(19, 24, 21, 0.97);
+    background: rgba(15, 22, 18, 0.97);
     backdrop-filter: blur(18px);
     border-top: 1px solid var(--border);
 }
@@ -695,7 +695,7 @@ a {
     height: 48px;
     flex-shrink: 0;
     border-radius: 7px;
-    background: linear-gradient(135deg, #315e40, #17251b);
+    background: linear-gradient(135deg, #1f7a52, #0f2a1d);
     display: grid;
     place-items: center;
     color: var(--accent);
@@ -741,7 +741,7 @@ a {
 .controls button {
     background: none;
     border: none;
-    color: #89948d;
+    color: #86998f;
     font-size: 15px;
     transition: 0.2s;
 }
@@ -757,12 +757,12 @@ a {
     display: grid;
     place-items: center;
     background: var(--accent);
-    color: #17231a;
+    color: #07140e;
     font-size: 13px;
 }
 
 .controls .play-btn:hover {
-    background: #c0f5ce;
+    background: #8ff0c0;
     transform: scale(1.07);
 }
 
@@ -815,12 +815,12 @@ input[type="range"] {
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #344239;
+    background: #2f4a3b;
     border-radius: 10px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #526b59;
+    background: #4a7a63;
 }
 
 /* RESPONSIVE */
