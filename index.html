@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musewave</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+
+            <a class="brand" href="#">
+                <span>♫</span> Musewave
+            </a>
+
+            <p class="side-heading">BROWSE MUSIC</p>
+
+            <nav>
+                <a class="nav-link active" href="#">
+                    <span>⌂</span> Home
+                </a>
+
+                <a class="nav-link" href="#albums">
+                    <span>▧</span> Albums
+                </a>
+
+                <a class="nav-link" href="#tracks">
+                    <span>♫</span> Tracks
+                </a>
+
+                <a class="nav-link" href="#genres">
+                    <span>◈</span> Genres
+                </a>
+            </nav>
+
+            <p class="side-heading library-heading">LIBRARY</p>
+
+            <nav>
+                <a class="nav-link" href="#recent">
+                    <span>◷</span> Recently Played
+                </a>
+
+                <a class="nav-link" href="#tracks">
+                    <span>♡</span> Favorite Tracks
+                </a>
+
+                <a class="nav-link" href="#playlists">
+                    <span>▤</span> Playlists
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="mini-note">
+                    Sua música.<br>
+                    <strong>Seu universo.</strong>
+                </div>
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Buscar músicas, artistas ou álbuns..."
+                    >
+                </div>
+
+                <div class="profile">
+                    <span class="profile-dot">M</span>
+                    <span>Minha biblioteca</span>
+                    <span>⌄</span>
+                </div>
+
+            </header>
+
+            <!-- HERO -->
+
+            <section class="hero">
+
+                <div class="hero-copy">
+
+                    <span class="eyebrow">
+                        YOUR DAILY SOUNDTRACK
+                    </span>
+
+                    <h1>
+                        Feel the<br>
+                        <em>frequency.</em>
+                    </h1>
+
+                    <p>
+                        Explore novos sons, descubra artistas
+                        e encontre sua próxima música favorita.
+                    </p>
+
+                    <button class="primary-btn" id="heroPlay">
+                        ▶ &nbsp; Explorar músicas
+                    </button>
+
+                </div>
+
+                <div class="hero-art">
+
+                    <div class="orb orb-one"></div>
+                    <div class="orb orb-two"></div>
+
+                    <div class="hero-equalizer">
+                        <i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i>
+                    </div>
+
+                    <span class="hero-note">♫</span>
+
+                </div>
+
+            </section>
+
+            <!-- ALBUMS -->
+
+            <section class="section" id="albums">
+
+                <div class="section-title">
+
+                    <div>
+                        <span class="eyebrow">
+                            SELECTED FOR YOU
+                        </span>
+
+                        <h2>Artists & albums</h2>
+                    </div>
+
+                    <a href="#tracks">Ver biblioteca ↗</a>
+
+                </div>
+
+                <div class="album-grid" id="albumGrid">
+
+                    <button class="album-card"
+                        data-title="After Hours"
+                        data-artist="The Weeknd">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&q=85"
+                            alt="Show com iluminação vermelha">
+
+                        <span class="album-name">After Hours</span>
+                        <span class="artist-name">The Weeknd</span>
+
+                    </button>
+
+                    <button class="album-card"
+                        data-title="Hollywood's Bleeding"
+                        data-artist="Post Malone">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&q=85"
+                            alt="Festival de música">
+
+                        <span class="album-name">Hollywood's Bleeding</span>
+                        <span class="artist-name">Post Malone</span>
+
+                    </button>
+
+                    <button class="album-card"
+                        data-title="Nectar"
+                        data-artist="Joji">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600&q=85"
+                            alt="Paisagem noturna">
+
+                        <span class="album-name">Nectar</span>
+                        <span class="artist-name">Joji</span>
+
+                    </button>
+
+                    <button class="album-card"
+                        data-title="IGOR"
+                        data-artist="Tyler, The Creator">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=85"
+                            alt="Show com luzes coloridas">
+
+                        <span class="album-name">IGOR</span>
+                        <span class="artist-name">Tyler, The Creator</span>
+
+                    </button>
+
+                    <button class="album-card"
+                        data-title="Currents"
+                        data-artist="Tame Impala">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600&q=85"
+                            alt="Paisagem colorida">
+
+                        <span class="album-name">Currents</span>
+                        <span class="artist-name">Tame Impala</span>
+
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- TRACKS -->
+
+            <section class="section tracks-section" id="tracks">
+
+                <div class="section-title">
+
+                    <div>
+                        <span class="eyebrow">
+                            LISTEN AGAIN
+                        </span>
+
+                        <h2>Recently played</h2>
+                    </div>
+
+                </div>
+
+                <div class="track-list" id="trackList">
+
+                    <div class="track-row"
+                        data-title="Blinding Lights"
+                        data-artist="The Weeknd">
+
+                        <span class="track-number">01</span>
+
+                        <div class="track-thumb thumb-orange">TW</div>
+
+                        <div class="track-info">
+                            <strong>Blinding Lights</strong>
+                            <span>The Weeknd</span>
+                        </div>
+
+                        <span class="track-album">After Hours</span>
+                        <span class="track-duration">3:20</span>
+
+                        <button class="heart-btn">♡</button>
+
+                    </div>
+
+                    <div class="track-row"
+                        data-title="Circles"
+                        data-artist="Post Malone">
+
+                        <span class="track-number">02</span>
+
+                        <div class="track-thumb thumb-blue">PM</div>
+
+                        <div class="track-info">
+                            <strong>Circles</strong>
+                            <span>Post Malone</span>
+                        </div>
+
+                        <span class="track-album">Hollywood's Bleeding</span>
+                        <span class="track-duration">3:35</span>
+
+                        <button class="heart-btn">♡</button>
+
+                    </div>
+
+                    <div class="track-row"
+                        data-title="Glimpse of Us"
+                        data-artist="Joji">
+
+                        <span class="track-number">03</span>
+
+                        <div class="track-thumb thumb-red">J</div>
+
+                        <div class="track-info">
+                            <strong>Glimpse of Us</strong>
+                            <span>Joji</span>
+                        </div>
+
+                        <span class="track-album">Smithereens</span>
+                        <span class="track-duration">3:53</span>
+
+                        <button class="heart-btn">♡</button>
+
+                    </div>
+
+                    <div class="track-row"
+                        data-title="EARFQUAKE"
+                        data-artist="Tyler, The Creator">
+
+                        <span class="track-number">04</span>
+
+                        <div class="track-thumb thumb-gray">TC</div>
+
+                        <div class="track-info">
+                            <strong>EARFQUAKE</strong>
+                            <span>Tyler, The Creator</span>
+                        </div>
+
+                        <span class="track-album">IGOR</span>
+                        <span class="track-duration">3:10</span>
+
+                        <button class="heart-btn">♡</button>
+
+                    </div>
+
+                    <div class="track-row"
+                        data-title="The Less I Know The Better"
+                        data-artist="Tame Impala">
+
+                        <span class="track-number">05</span>
+
+                        <div class="track-thumb thumb-green">TI</div>
+
+                        <div class="track-info">
+                            <strong>The Less I Know The Better</strong>
+                            <span>Tame Impala</span>
+                        </div>
+
+                        <span class="track-album">Currents</span>
+                        <span class="track-duration">3:36</span>
+
+                        <button class="heart-btn">♡</button>
+
+                    </div>
+
+                    <div class="track-row"
+                        data-title="No Surprises"
+                        data-artist="Radiohead">
+
+                        <span class="track-number">06</span>
+
+                        <div class="track-thumb thumb-purple">RH</div>
+
+                        <div class="track-info">
+                            <strong>No Surprises</strong>
+                            <span>Radiohead</span>
+                        </div>
+
+                        <span class="track-album">OK Computer</span>
+                        <span class="track-duration">3:48</span>
+
+                        <button class="heart-btn">♡</button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- RIGHT PANEL -->
+
+        <aside class="right-panel">
+
+            <div class="panel-top">
+                <span>NOW PLAYING</span>
+                <button class="dots">•••</button>
+            </div>
+
+            <div class="now-art">
+                <div class="now-art-inner">♫</div>
+            </div>
+
+            <h3 id="sideTitle">Escolha uma música</h3>
+
+            <p id="sideArtist">
+                Seu próximo som começa aqui
+            </p>
+
+            <div class="wave-card">
+
+                <span>YOUR SOUNDTRACK</span>
+
+                <div class="wave">
+                    <i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i>
+                </div>
+
+            </div>
+
+            <div class="panel-playlists" id="playlists">
+
+                <div class="panel-title">
+                    Playlists
+                    <a href="#">Ver todas</a>
+                </div>
+
+                <p>✦ &nbsp; Midnight Vibes <small>28 músicas</small></p>
+                <p>◉ &nbsp; Alternative Mix <small>35 músicas</small></p>
+                <p>♫ &nbsp; Slow Motion <small>21 músicas</small></p>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+    <!-- PLAYER -->
+
+    <footer class="player">
+
+        <div class="playing-track">
+
+            <div class="playing-cover">♫</div>
+
+            <div>
+                <strong id="playerTitle">
+                    Nenhuma música selecionada
+                </strong>
+
+                <span id="playerArtist">Musewave</span>
+            </div>
+
+            <button class="heart-btn" id="playerHeart">♡</button>
+
+        </div>
+
+        <div class="player-center">
+
+            <div class="controls">
+
+                <button id="shuffleBtn">⤨</button>
+                <button id="prevBtn">|◀</button>
+
+                <button class="play-btn" id="playBtn">
+                    ▶
+                </button>
+
+                <button id="nextBtn">▶|</button>
+                <button id="repeatBtn">↻</button>
+
+            </div>
+
+            <div class="progress-line">
+
+                <span id="currentTime">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    min="0"
+                    max="100"
+                    value="0">
+
+                <span id="totalTime">0:00</span>
+
+            </div>
+
+        </div>
+
+        <div class="volume">
+
+            <span>🔊</span>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.75">
+
+        </div>
+
+    </footer>
+
+    <input
+        type="file"
+        id="filePicker"
+        accept="audio/*"
+        multiple
+        hidden>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
